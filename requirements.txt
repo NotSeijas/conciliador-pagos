@@ -1,0 +1,12 @@
+SQLAlchemy>=2.0
+PyMuPDF>=1.24
+Pillow>=10.1
+openpyxl>=3.1
+lxml>=5.0
+RapidFuzz>=3.0
+rapidocr>=3.0
+onnxruntime>=1.18
+python-dotenv>=1.0
+# Opcionales
+# PyMySQL>=1.1     -> para usar MySQL (DATABASE_URL=mysql+pymysql://...)
+# anthropic>=1.0   -> para leer vouchers con IA (MOTOR_LECTURA=ia)
